@@ -1,5 +1,11 @@
 # trieb.work HELM Charts
 
+> [!WARNING]
+> **DEPRECATED – these charts are no longer maintained.**
+> This repository and all charts in it (saleor, saleor-apps, strapi, gtm-server-container-cluster) are deprecated and the repository is archived.
+> There will be no further updates, bug fixes or security fixes. Use them at your own risk; we recommend migrating to a maintained deployment setup.
+> Existing chart versions stay available in the Helm repository for now.
+
 This repository hosts our collection of Helm charts for various applications. We maintain these charts with stability and best practices in mind.
 
 ## Installation
