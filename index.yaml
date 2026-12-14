@@ -3,6 +3,17 @@ entries:
   gtm-server-container-cluster:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-14T10:50:07.617840419Z"
+    deprecated: true
+    description: A Helm chart for Kubernetes
+    digest: 5a6b7424bd6b9fd28831bca0f823fbdd7b483c296689893a61766baf7bf7aa04
+    name: gtm-server-container-cluster
+    type: application
+    urls:
+    - https://github.com/trieb-work/helm-charts/releases/download/gtm-server-container-cluster-0.1.9/gtm-server-container-cluster-0.1.9.tgz
+    version: 0.1.9
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2024-07-24T22:46:08.638330872Z"
     description: A Helm chart for Kubernetes
     digest: aed7a16e0f15563b3ee10e2ccaf52df6eeb0723e10980fb07f3288845c946d72
@@ -72,6 +83,34 @@ entries:
     - https://github.com/trieb-work/helm-charts/releases/download/gtm-server-container-cluster-0.1.0/gtm-server-container-cluster-0.1.0.tgz
     version: 0.1.0
   saleor:
+  - apiVersion: v2
+    appVersion: 3.21.8
+    created: "2026-12-14T10:50:07.892596663Z"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 12.12.5
+    - condition: redis.enabled
+      name: redis
+      repository: https://charts.bitnami.com/bitnami
+      version: 22.0.7
+    deprecated: true
+    description: A Helm chart for deploying Saleor e-commerce platform with Dashboard
+    digest: 2647f6b0938012dc7fa3280aedf0789739541d812a0367794b36568f07d290bd
+    keywords:
+    - saleor
+    - ecommerce
+    - graphql
+    - dashboard
+    maintainers:
+    - email: info@trieb.work
+      name: trieb.work
+    name: saleor
+    type: application
+    urls:
+    - https://github.com/trieb-work/helm-charts/releases/download/saleor-2.3.10/saleor-2.3.10.tgz
+    version: 2.3.10
   - apiVersion: v2
     appVersion: 3.21.8
     created: "2025-10-13T09:41:08.944457979Z"
@@ -1999,6 +2038,26 @@ entries:
   saleor-apps:
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-14T10:50:08.160740541Z"
+    dependencies:
+    - condition: redis.enabled
+      name: redis
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.6.4
+    deprecated: true
+    description: A Helm chart for deploying Saleor Apps with shared Redis and DynamoDB
+      support for Avatax. Includes the official Saleor apps by default and allows
+      to add custom apps.
+    digest: b6bfded86555e66ed35f6026eb0cc613727302e6eaf992a31d57065a769b0eb3
+    maintainers:
+    - name: trieb.work
+    name: saleor-apps
+    type: application
+    urls:
+    - https://github.com/trieb-work/helm-charts/releases/download/saleor-apps-0.6.1/saleor-apps-0.6.1.tgz
+    version: 0.6.1
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2025-10-15T11:10:24.70934318Z"
     dependencies:
     - condition: redis.enabled
@@ -2912,6 +2971,22 @@ entries:
     - https://github.com/trieb-work/Saleor-Helm-Chart/releases/download/saleor-helm-0.1.5/saleor-helm-0.1.5.tgz
     version: 0.1.5
   strapi:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-12-14T10:50:08.398798476Z"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 13.2.9
+    deprecated: true
+    description: A Helm chart for Strapi Headless API
+    digest: 1ca18d722588935a2bedce77f4b46ea2edcb1d516da3676b6b15eb9be74ce512
+    name: strapi
+    type: application
+    urls:
+    - https://github.com/trieb-work/helm-charts/releases/download/strapi-0.2.8/strapi-0.2.8.tgz
+    version: 0.2.8
   - apiVersion: v2
     appVersion: 1.16.0
     created: "2024-06-23T16:19:04.152794122Z"
@@ -3837,4 +3912,4 @@ entries:
     urls:
     - https://github.com/trieb-work/helm-charts/releases/download/strapi-0.1.0/strapi-0.1.0.tgz
     version: 0.1.0
-generated: "2025-10-15T11:10:24.709796137Z"
+generated: "2026-12-14T10:50:08.399337153Z"
